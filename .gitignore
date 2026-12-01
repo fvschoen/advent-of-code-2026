@@ -2,3 +2,6 @@
 input.txt
 **/input.txt
 .env
+**/input*.txt
+**/sample*.txt
+**/.venv
